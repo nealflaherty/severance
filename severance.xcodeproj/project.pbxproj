@@ -1,0 +1,661 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1007D86F2F60C3A300DE4773 /* severanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D86E2F60C3A300DE4773 /* severanceApp.swift */; };
+		1007D8712F60C3A300DE4773 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D8702F60C3A300DE4773 /* ContentView.swift */; };
+		1007D8732F60C3A500DE4773 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1007D8722F60C3A500DE4773 /* Assets.xcassets */; };
+		1007D8762F60C3A500DE4773 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1007D8752F60C3A500DE4773 /* Preview Assets.xcassets */; };
+		1036DA0E2F61E2E2008B892C /* ny58-met-fragmentary-colossal-head-of-a-youth-favourite-10-cut-2-repaired.stl in Resources */ = {isa = PBXBuildFile; fileRef = 1036DA0D2F61E2E2008B892C /* ny58-met-fragmentary-colossal-head-of-a-youth-favourite-10-cut-2-repaired.stl */; };
+		1007D8812F60C3A500DE4773 /* severanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D8802F60C3A500DE4773 /* severanceTests.swift */; };
+		1007D88B2F60C3A500DE4773 /* severanceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D88A2F60C3A500DE4773 /* severanceUITests.swift */; };
+		1007D88D2F60C3A500DE4773 /* severanceUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D88C2F60C3A500DE4773 /* severanceUITestsLaunchTests.swift */; };
+		1007D89A2F60C3B100DE4773 /* AudioProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D8992F60C3B100DE4773 /* AudioProcessor.swift */; };
+		1007D89C2F60C3B200DE4773 /* ModelManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D89B2F60C3B200DE4773 /* ModelManager.swift */; };
+		1007D89E2F60C3B300DE4773 /* DropZoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D89D2F60C3B300DE4773 /* DropZoneView.swift */; };
+		1007D8A02F60C3B400DE4773 /* StemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1007D89F2F60C3B400DE4773 /* StemsView.swift */; };
+		1036DA0C2F61E2D1008B892C /* SceneKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1036DA0B2F61E2D1008B892C /* SceneKitView.swift */; };
+		3B2C4D5E6F7A8B9C0D1E2F30 /* ModelDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2C4D5E6F7A8B9C0D1E2F31 /* ModelDownloader.swift */; };
+		A1B2C3D4E5F60718091A2B3C /* DemucsMLX in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60718091A2B3D /* DemucsMLX */; };
+		C4D5E6F708192A3B4C5D6E7F /* htdemucs.safetensors in Resources */ = {isa = PBXBuildFile; fileRef = C4D5E6F708192A3B4C5D6E80 /* htdemucs.safetensors */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1007D87D2F60C3A500DE4773 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1007D8632F60C3A300DE4773 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1007D86A2F60C3A300DE4773;
+			remoteInfo = severance;
+		};
+		1007D8872F60C3A500DE4773 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1007D8632F60C3A300DE4773 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1007D86A2F60C3A300DE4773;
+			remoteInfo = severance;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1007D86B2F60C3A300DE4773 /* severance.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = severance.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1007D86E2F60C3A300DE4773 /* severanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = severanceApp.swift; sourceTree = "<group>"; };
+		1007D8702F60C3A300DE4773 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1007D8722F60C3A500DE4773 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1007D8752F60C3A500DE4773 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		1007D8772F60C3A500DE4773 /* severance.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = severance.entitlements; sourceTree = "<group>"; };
+		1007D87C2F60C3A500DE4773 /* severanceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = severanceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1007D8802F60C3A500DE4773 /* severanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = severanceTests.swift; sourceTree = "<group>"; };
+		1007D8862F60C3A500DE4773 /* severanceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = severanceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1007D88A2F60C3A500DE4773 /* severanceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = severanceUITests.swift; sourceTree = "<group>"; };
+		1007D88C2F60C3A500DE4773 /* severanceUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = severanceUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		1007D8992F60C3B100DE4773 /* AudioProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioProcessor.swift; sourceTree = "<group>"; };
+		1007D89B2F60C3B200DE4773 /* ModelManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelManager.swift; sourceTree = "<group>"; };
+		1007D89D2F60C3B300DE4773 /* DropZoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropZoneView.swift; sourceTree = "<group>"; };
+		1007D89F2F60C3B400DE4773 /* StemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StemsView.swift; sourceTree = "<group>"; };
+		1036DA0B2F61E2D1008B892C /* SceneKitView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SceneKitView.swift; sourceTree = "<group>"; };
+		1036DA0D2F61E2E2008B892C /* ny58-met-fragmentary-colossal-head-of-a-youth-favourite-10-cut-2-repaired.stl */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ny58-met-fragmentary-colossal-head-of-a-youth-favourite-10-cut-2-repaired.stl"; sourceTree = "<group>"; };
+		3B2C4D5E6F7A8B9C0D1E2F31 /* ModelDownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelDownloader.swift; sourceTree = "<group>"; };
+		C4D5E6F708192A3B4C5D6E80 /* htdemucs.safetensors */ = {isa = PBXFileReference; lastKnownFileType = file; path = "htdemucs.safetensors"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1007D8682F60C3A300DE4773 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718091A2B3C /* DemucsMLX in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1007D8792F60C3A500DE4773 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1007D8832F60C3A500DE4773 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1007D8622F60C3A300DE4773 = {
+			isa = PBXGroup;
+			children = (
+				1007D86D2F60C3A300DE4773 /* severance */,
+				1007D87F2F60C3A500DE4773 /* severanceTests */,
+				1007D8892F60C3A500DE4773 /* severanceUITests */,
+				1007D86C2F60C3A300DE4773 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1007D86C2F60C3A300DE4773 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1007D86B2F60C3A300DE4773 /* severance.app */,
+				1007D87C2F60C3A500DE4773 /* severanceTests.xctest */,
+				1007D8862F60C3A500DE4773 /* severanceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1007D86D2F60C3A300DE4773 /* severance */ = {
+			isa = PBXGroup;
+			children = (
+				1007D86E2F60C3A300DE4773 /* severanceApp.swift */,
+				1007D8702F60C3A300DE4773 /* ContentView.swift */,
+				1007D8992F60C3B100DE4773 /* AudioProcessor.swift */,
+				1007D89B2F60C3B200DE4773 /* ModelManager.swift */,
+				3B2C4D5E6F7A8B9C0D1E2F31 /* ModelDownloader.swift */,
+				1007D89D2F60C3B300DE4773 /* DropZoneView.swift */,
+				1007D89F2F60C3B400DE4773 /* StemsView.swift */,
+				1036DA0B2F61E2D1008B892C /* SceneKitView.swift */,
+				1007D8A32F60C3C200DE4773 /* Resources */,
+				1007D8722F60C3A500DE4773 /* Assets.xcassets */,
+				1007D8772F60C3A500DE4773 /* severance.entitlements */,
+				1007D8742F60C3A500DE4773 /* Preview Content */,
+			);
+			path = severance;
+			sourceTree = "<group>";
+		};
+		1007D8742F60C3A500DE4773 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				1007D8752F60C3A500DE4773 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		1007D87F2F60C3A500DE4773 /* severanceTests */ = {
+			isa = PBXGroup;
+			children = (
+				1007D8802F60C3A500DE4773 /* severanceTests.swift */,
+			);
+			path = severanceTests;
+			sourceTree = "<group>";
+		};
+		1007D8892F60C3A500DE4773 /* severanceUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1007D88A2F60C3A500DE4773 /* severanceUITests.swift */,
+				1007D88C2F60C3A500DE4773 /* severanceUITestsLaunchTests.swift */,
+			);
+			path = severanceUITests;
+			sourceTree = "<group>";
+		};
+		1007D8A32F60C3C200DE4773 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1036DA0D2F61E2E2008B892C /* ny58-met-fragmentary-colossal-head-of-a-youth-favourite-10-cut-2-repaired.stl */,
+				C4D5E6F708192A3B4C5D6E80 /* htdemucs.safetensors */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1007D86A2F60C3A300DE4773 /* severance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1007D8902F60C3A500DE4773 /* Build configuration list for PBXNativeTarget "severance" */;
+			buildPhases = (
+				D1E2F3A4B5C6D7E8F9A0B1C2 /* Download Model */,
+				1007D8672F60C3A300DE4773 /* Sources */,
+				1007D8682F60C3A300DE4773 /* Frameworks */,
+				1007D8692F60C3A300DE4773 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = severance;
+			packageProductDependencies = (
+				A1B2C3D4E5F60718091A2B3D /* DemucsMLX */,
+			);
+			productName = severance;
+			productReference = 1007D86B2F60C3A300DE4773 /* severance.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1007D87B2F60C3A500DE4773 /* severanceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1007D8932F60C3A500DE4773 /* Build configuration list for PBXNativeTarget "severanceTests" */;
+			buildPhases = (
+				1007D8782F60C3A500DE4773 /* Sources */,
+				1007D8792F60C3A500DE4773 /* Frameworks */,
+				1007D87A2F60C3A500DE4773 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1007D87E2F60C3A500DE4773 /* PBXTargetDependency */,
+			);
+			name = severanceTests;
+			productName = severanceTests;
+			productReference = 1007D87C2F60C3A500DE4773 /* severanceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1007D8852F60C3A500DE4773 /* severanceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1007D8962F60C3A500DE4773 /* Build configuration list for PBXNativeTarget "severanceUITests" */;
+			buildPhases = (
+				1007D8822F60C3A500DE4773 /* Sources */,
+				1007D8832F60C3A500DE4773 /* Frameworks */,
+				1007D8842F60C3A500DE4773 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1007D8882F60C3A500DE4773 /* PBXTargetDependency */,
+			);
+			name = severanceUITests;
+			productName = severanceUITests;
+			productReference = 1007D8862F60C3A500DE4773 /* severanceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1007D8632F60C3A300DE4773 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					1007D86A2F60C3A300DE4773 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					1007D87B2F60C3A500DE4773 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 1007D86A2F60C3A300DE4773;
+					};
+					1007D8852F60C3A500DE4773 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 1007D86A2F60C3A300DE4773;
+					};
+				};
+			};
+			buildConfigurationList = 1007D8662F60C3A300DE4773 /* Build configuration list for PBXProject "severance" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1007D8622F60C3A300DE4773;
+			packageReferences = (
+				A1B2C3D4E5F60718091A2B3E /* XCLocalSwiftPackageReference "demucs-mlx/swift" */,
+			);
+			productRefGroup = 1007D86C2F60C3A300DE4773 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1007D86A2F60C3A300DE4773 /* severance */,
+				1007D87B2F60C3A500DE4773 /* severanceTests */,
+				1007D8852F60C3A500DE4773 /* severanceUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1007D8692F60C3A300DE4773 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1007D8762F60C3A500DE4773 /* Preview Assets.xcassets in Resources */,
+				1007D8732F60C3A500DE4773 /* Assets.xcassets in Resources */,
+				1036DA0E2F61E2E2008B892C /* ny58-met-fragmentary-colossal-head-of-a-youth-favourite-10-cut-2-repaired.stl in Resources */,
+				C4D5E6F708192A3B4C5D6E7F /* htdemucs.safetensors in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1007D87A2F60C3A500DE4773 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1007D8842F60C3A500DE4773 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D1E2F3A4B5C6D7E8F9A0B1C2 /* Download Model */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/demucs-mlx/tools/download_model.sh",
+			);
+			name = "Download Model";
+			outputPaths = (
+				"$(SRCROOT)/severance/Resources/htdemucs.safetensors",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "MODEL_PATH=\"${SRCROOT}/severance/Resources/htdemucs.safetensors\"\nSOURCE_PATH=\"${SRCROOT}/demucs-mlx/models/htdemucs.safetensors\"\nSCRIPT_PATH=\"${SRCROOT}/demucs-mlx/tools/download_model.sh\"\n\nif [ -f \"$MODEL_PATH\" ]; then\n    echo \"Model already exists at $MODEL_PATH\"\n    exit 0\nfi\n\n# Check if already downloaded to demucs-mlx/models/\nif [ ! -f \"$SOURCE_PATH\" ]; then\n    echo \"Downloading model...\"\n    \"$SCRIPT_PATH\"\nfi\n\nif [ -f \"$SOURCE_PATH\" ]; then\n    echo \"Copying model to Resources...\"\n    cp \"$SOURCE_PATH\" \"$MODEL_PATH\"\n    echo \"Done.\"\nelse\n    echo \"error: Failed to download model. Run manually: cd demucs-mlx && ./tools/download_model.sh\"\n    exit 1\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1007D8672F60C3A300DE4773 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1007D8712F60C3A300DE4773 /* ContentView.swift in Sources */,
+				1007D86F2F60C3A300DE4773 /* severanceApp.swift in Sources */,
+				1007D89A2F60C3B100DE4773 /* AudioProcessor.swift in Sources */,
+				1007D89C2F60C3B200DE4773 /* ModelManager.swift in Sources */,
+				3B2C4D5E6F7A8B9C0D1E2F30 /* ModelDownloader.swift in Sources */,
+				1007D89E2F60C3B300DE4773 /* DropZoneView.swift in Sources */,
+				1036DA0C2F61E2D1008B892C /* SceneKitView.swift in Sources */,
+				1007D8A02F60C3B400DE4773 /* StemsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1007D8782F60C3A500DE4773 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1007D8812F60C3A500DE4773 /* severanceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1007D8822F60C3A500DE4773 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1007D88D2F60C3A500DE4773 /* severanceUITestsLaunchTests.swift in Sources */,
+				1007D88B2F60C3A500DE4773 /* severanceUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1007D87E2F60C3A500DE4773 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1007D86A2F60C3A300DE4773 /* severance */;
+			targetProxy = 1007D87D2F60C3A500DE4773 /* PBXContainerItemProxy */;
+		};
+		1007D8882F60C3A500DE4773 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1007D86A2F60C3A300DE4773 /* severance */;
+			targetProxy = 1007D8872F60C3A500DE4773 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1007D88E2F60C3A500DE4773 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Debug;
+		};
+		1007D88F2F60C3A500DE4773 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1007D8912F60C3A500DE4773 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = severance/severance.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"severance/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nealflaherty.severance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1007D8922F60C3A500DE4773 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = severance/severance.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"severance/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nealflaherty.severance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1007D8942F60C3A500DE4773 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nealflaherty.severanceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/severance.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/severance";
+			};
+			name = Debug;
+		};
+		1007D8952F60C3A500DE4773 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nealflaherty.severanceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/severance.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/severance";
+			};
+			name = Release;
+		};
+		1007D8972F60C3A500DE4773 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nealflaherty.severanceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = severance;
+			};
+			name = Debug;
+		};
+		1007D8982F60C3A500DE4773 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nealflaherty.severanceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = severance;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1007D8662F60C3A300DE4773 /* Build configuration list for PBXProject "severance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1007D88E2F60C3A500DE4773 /* Debug */,
+				1007D88F2F60C3A500DE4773 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1007D8902F60C3A500DE4773 /* Build configuration list for PBXNativeTarget "severance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1007D8912F60C3A500DE4773 /* Debug */,
+				1007D8922F60C3A500DE4773 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1007D8932F60C3A500DE4773 /* Build configuration list for PBXNativeTarget "severanceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1007D8942F60C3A500DE4773 /* Debug */,
+				1007D8952F60C3A500DE4773 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1007D8962F60C3A500DE4773 /* Build configuration list for PBXNativeTarget "severanceUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1007D8972F60C3A500DE4773 /* Debug */,
+				1007D8982F60C3A500DE4773 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A1B2C3D4E5F60718091A2B3E /* XCLocalSwiftPackageReference "demucs-mlx/swift" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "demucs-mlx/swift";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B2C3D4E5F60718091A2B3D /* DemucsMLX */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DemucsMLX;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1007D8632F60C3A300DE4773 /* Project object */;
+}
